@@ -35,3 +35,4 @@ Estas son condiciones de modificación utilizadas para definir los datos que des
 
 # Función
 
+Las funciones nos permiten hacer cálculos por grupos
