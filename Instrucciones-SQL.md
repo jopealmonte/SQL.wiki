@@ -8,7 +8,7 @@ Una instrucción puede estar generalmente formada por 4 Partes:
 
 ***
 
-### Comandos
+# Comandos
 
 Los comandos pueden ser de 4 Tipos
 
@@ -19,7 +19,7 @@ Los comandos pueden ser de 4 Tipos
 
 ***
 
-### Cláusulas
+# Cláusulas
 
 Estas son condiciones de modificación utilizadas para definir los datos que desea seleccionar o manipular
 
@@ -27,11 +27,11 @@ Estas son condiciones de modificación utilizadas para definir los datos que des
 
 ***
 
-### Operadores
+# Operadores
 
 ![image](https://github.com/jopealmonte/SQL/assets/80287073/ff9bc979-7c06-4fc6-982e-4d18aed386f2)
 
 ***
 
-### Función
+# Función
 
